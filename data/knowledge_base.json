@@ -1,0 +1,64 @@
+{
+  "agentProfile": {
+    "name": "Jordan Taylor",
+    "brokerage": "Compass",
+    "serviceAreas": ["Manhattan", "Brooklyn", "Queens"],
+    "calComBookingUrl": "https://cal.com/agent-handle/15min"
+  },
+  "listings": [
+    {
+      "id": "nyc-condo-001",
+      "address": "88 Franklin Street, Apt 5A, New York, NY",
+      "neighborhood": "Tribeca",
+      "price": 2450000,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "sqft": 1480,
+      "propertyType": "Condo",
+      "monthlyMaintenanceOrHOA": 1850,
+      "taxesMonthly": 1320,
+      "status": "Active",
+      "highlights": ["Floor-to-ceiling windows", "Open chef's kitchen", "Full-service building"],
+      "faqNotes": "Condominium ownership. Buyers should independently confirm current building policies, assessments, and financials. No verified pet restriction information is currently on file.",
+      "listingUrl": "https://www.compass.com/"
+    },
+    {
+      "id": "nyc-coop-002",
+      "address": "140 West 82nd Street, Apt 7C, New York, NY",
+      "neighborhood": "Upper West Side",
+      "price": 1295000,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "sqft": 1120,
+      "propertyType": "Co-op",
+      "monthlyMaintenanceOrHOA": 2140,
+      "taxesMonthly": 0,
+      "status": "Active",
+      "highlights": ["Pre-war details", "Separate dining area", "Doorman building"],
+      "faqNotes": "Co-op board approval is required. Down-payment, debt-to-income, sublet, flip-tax, and pet policies must be confirmed with the managing agent; they are not verified in this sample record.",
+      "listingUrl": "https://www.compass.com/"
+    },
+    {
+      "id": "brooklyn-townhome-003",
+      "address": "41 Bergen Street, Brooklyn, NY",
+      "neighborhood": "Boerum Hill",
+      "price": 3850000,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "sqft": 2680,
+      "propertyType": "Townhouse",
+      "monthlyMaintenanceOrHOA": 0,
+      "taxesMonthly": 1980,
+      "status": "Coming Soon",
+      "highlights": ["Private garden", "Restored architectural details", "Multiple entertaining spaces"],
+      "faqNotes": "Townhouse sale. Availability date, renovation history, and any landmark-related requirements should be confirmed by the agent. No HOA amount is listed in this sample record.",
+      "listingUrl": "https://www.compass.com/"
+    }
+  ],
+  "generalFaqs": {
+    "buyingProcess": "A typical purchase includes defining search criteria, touring properties, reviewing comparable sales, submitting an offer, completing attorney review and due diligence, securing financing where applicable, and closing. The exact process varies by property and transaction.",
+    "sellingProcess": "A sale generally begins with a pricing and preparation consultation, followed by marketing, showings, offer review, contract, due diligence, and closing. The agent can discuss a property-specific strategy after learning about the home.",
+    "financingAndPreApproval": "Buyers using financing often speak with a lender and obtain a pre-approval before making an offer. Cash buyers may be asked for proof of funds. The agent can introduce a lender, but cannot provide lending or financial advice.",
+    "commissionAndRepresentation": "Representation, services, and compensation are discussed directly with the agent and documented in the applicable agreements. Compensation is negotiable and should be reviewed before signing."
+  }
+}
