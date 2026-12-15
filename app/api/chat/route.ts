@@ -57,11 +57,8 @@ export async function POST(request: Request) {
         })
       },
       onError: ({ error }) => {
-  console.error("GEMINI STREAM ERROR:", error);
-},
-onError: ({ error }) => {
-  console.error("GEMINI STREAM ERROR:", error);
-},
+        console.error("GEMINI STREAM ERROR:", error);
+      },
       maxSteps: 3
     });
     return result.toDataStreamResponse();

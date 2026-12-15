@@ -1,8 +1,8 @@
 {
   "agentProfile": {
-    "name": "Jordan Taylor",
+    "name": "Zoe Gale",
     "brokerage": "Compass",
-    "serviceAreas": ["Manhattan", "Brooklyn", "Queens"],
+    "serviceAreas": ["Manhattan", "Brooklyn", "Queens", "Bronx"],
     "calComBookingUrl": "https://cal.com/agent-handle/15min"
   },
   "listings": [
