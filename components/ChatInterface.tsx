@@ -7,7 +7,7 @@ import type { Listing } from "@/lib/schemas/lead";
 import { QualificationModal } from "@/components/QualificationModal";
 import { BookingConfirmation } from "@/components/BookingConfirmation";
 
-const starterChips = ["See active listings & pricing", "Schedule a private tour", "Get a home valuation"];
+const starterChips = ["Schedule a private tour", "Get a home valuation", "I have a compass listing I had questions about"];
 
 export function ChatInterface({ listing, selling }: { listing?: Listing; selling: boolean }) {
   const [qualificationOpen, setQualificationOpen] = useState(false);
