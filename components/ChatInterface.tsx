@@ -54,7 +54,7 @@ function extractCompassUrl(text: string): string | null {
 }
 
 type ContactPrefill = {
-  intent?: string;
+  intent?: "Buy" | "Sell" | "Both" | "Rent/Other";
   targetPropertyOrArea?: string;
   primaryQuestionSummary?: string;
   compassListingUrl?: string;
@@ -135,8 +135,13 @@ export function ChatInterface({
 
         setPrefill({
           intent:
-            String(toolInput.detectedIntent || "") ||
-            (selling ? "Sell" : "Buy"),
+            ["Buy", "Sell", "Both", "Rent/Other"].includes(
+              String(toolInput.detectedIntent)
+            )
+              ? (String(toolInput.detectedIntent) as ContactPrefill["intent"])
+              : selling
+                ? "Sell"
+                : "Buy",
 
           targetPropertyOrArea:
             String(toolInput.targetPropertyOrArea || "") ||
