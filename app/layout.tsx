@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Real Estate Concierge",
+  title: "Zoe Gale - Concierge",
   description: "A thoughtful first step toward your next move."
 };
 
